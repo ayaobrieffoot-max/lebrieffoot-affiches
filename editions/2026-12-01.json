@@ -1,0 +1,40 @@
+{
+  "date": "Mardi 1er décembre 2026",
+  "items": [
+    {
+      "tag": "Ligue 1",
+      "title": "Sima claque un quintuplé !",
+      "detail": "Lens gagne 5-2 à Angers : 1er quintuplé en Ligue 1 depuis 12 ans.",
+      "react": "Il a laissé le ballon à qui ? 😂⚽",
+      "source": "Franceinfo · Sport News Africa"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "PSG et OM gagnent 2-0",
+      "detail": "Paris bat Lorient au Parc, Marseille s'impose à Auxerre.",
+      "react": "Qui finira devant, Paris ou l'OM ? 🤔",
+      "source": "PSG.fr · ICI"
+    },
+    {
+      "tag": "Liga",
+      "title": "Le Real chute contre Alavés",
+      "detail": "Battu 1-2 malgré Mbappé, Bellingham exclu : fin de 10 succès de rang.",
+      "react": "Le Bernabéu n'a rien compris 😳",
+      "source": "Eurosport · Goal"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Brentford gifle Man United",
+      "detail": "0-4 à Old Trafford pour la première de Pochettino à domicile.",
+      "react": "Pochettino, bienvenue chez toi 😬",
+      "source": "Sky Sports · TNT Sports"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "Monaco fait tomber l'OL",
+      "detail": "Victoire 3-1 de l'ASM à Lyon dimanche soir.",
+      "react": "Lyon, on se réveille quand ? 😴",
+      "source": "Foot Mercato · Maxifoot"
+    }
+  ]
+}
