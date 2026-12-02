@@ -1,0 +1,40 @@
+{
+  "date": "Mercredi 2 décembre 2026",
+  "items": [
+    {
+      "tag": "Coupe de France",
+      "title": "PSG à Milizac, l'OM à Castanet",
+      "detail": "Tirage des 32es : Nice-Toulouse, seul duel de Ligue 1. Matchs 18-20 déc.",
+      "react": "Milizac, prépare la fête ! 😅🏆",
+      "source": "Sports Illustrated · ActuaNews"
+    },
+    {
+      "tag": "Coupe d'Allemagne",
+      "title": "Triplé de Pavlović, Bayern 6-1",
+      "detail": "Le Bayern écrase le Hertha Berlin et file en quarts de finale.",
+      "react": "Le Hertha a vu passer l'orage ⛈️😬",
+      "source": "t-online · sport.de"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "DNCG : feu vert pour Paris",
+      "detail": "Aucune mesure contre le PSG, Lens et Brest avant le mercato d'hiver.",
+      "react": "Et l'OM, c'est pour quand ? 👀💸",
+      "source": "LFP · Footeo"
+    },
+    {
+      "tag": "Foot africain",
+      "title": "Le Kenya vire Benni McCarthy",
+      "detail": "Le co-hôte de la CAN 2027 limoge son sélectionneur et tout son staff.",
+      "react": "À quelques mois de la CAN… 😳🔥",
+      "source": "Kawowo Sports · Nation Africa"
+    },
+    {
+      "tag": "Coupe CAF",
+      "title": "Belouizdad passe en poules",
+      "detail": "Le CR Belouizdad atomise l'AS Douanes 6-0 en Coupe de la Confédération.",
+      "react": "Six buts, qui dit mieux ? 🔥⚽",
+      "source": "Sport News Africa · Kawarji"
+    }
+  ]
+}
