@@ -1,0 +1,40 @@
+{
+  "date": "Jeudi 3 décembre 2026",
+  "items": [
+    {
+      "tag": "CAF Awards",
+      "title": "Hakimi, encore roi d'Afrique",
+      "detail": "Le Parisien garde son titre à Lagos, l'Ivoirien Diomande meilleur jeune.",
+      "react": "Paris applaudit son Lion 🦁👏",
+      "source": "Sport News Africa · Africa Top Sports"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "Droits TV : verdict vendredi",
+      "detail": "Offres déposées pour 2027-2032 : la LFP choisit ce vendredi 4 décembre.",
+      "react": "Qui va payer pour la L1 ? 📺💸",
+      "source": "Sud Radio · But!"
+    },
+    {
+      "tag": "Liga",
+      "title": "Le Barça fait tomber l'Atlético",
+      "detail": "Raphinha et Yamal buteurs, 2-1 : six points d'avance sur le Real.",
+      "react": "Le Real peut-il revenir ? 👀",
+      "source": "FC Barcelona · Al Jazeera"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Man United coule à Newcastle",
+      "detail": "Doublé de Barnes (2-1) : 3 défaites en 3 matchs pour Pochettino.",
+      "react": "Old Trafford a le vertige 😬📉",
+      "source": "Al Jazeera · ESPN"
+    },
+    {
+      "tag": "Liga",
+      "title": "Le Real cartonne à San Sebastián",
+      "detail": "Large succès 4-0 sur la Real Sociedad, Güler et Vinicius buteurs.",
+      "react": "Le Real répond présent 💪⚪",
+      "source": "ESPN · beIN Sports"
+    }
+  ]
+}
