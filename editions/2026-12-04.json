@@ -1,0 +1,40 @@
+{
+  "date": "Vendredi 4 décembre 2026",
+  "items": [
+    {
+      "tag": "Droits TV L1",
+      "title": "beIN et Disney+ seuls en lice",
+      "detail": "Deux offres pour 2027-2032, la LFP les ouvre ce vendredi midi.",
+      "react": "Canal+ a zappé… qui va payer ? 📺",
+      "source": "RMC Sport · But! Football Club"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "Toulouse-PSG ce soir",
+      "detail": "Le leader (29 pts) lance la 13e journée à 20 h 45 au Stadium.",
+      "react": "Le Téf peut-il piéger Paris ? 🤔",
+      "source": "Sport News Africa · Pulse"
+    },
+    {
+      "tag": "Coupe du Roi",
+      "title": "Getafe sorti par une D4",
+      "detail": "Le Real Ávila gagne 1-0 et file en 16es pour la 1re fois de son histoire.",
+      "react": "Mangala, on rentre à pied ? 🚶",
+      "source": "Walfoot · COPE"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Ouattara freine Arsenal",
+      "detail": "Le Burkinabé égalise à la 88e (1-1), Arsenal garde 4 points d'avance.",
+      "react": "Les Gunners ont tremblé 😅🔫",
+      "source": "Sport News Africa · Dave Sport"
+    },
+    {
+      "tag": "Mondial U17",
+      "title": "Les Lionceaux éliminés",
+      "detail": "Le Maroc U17 tombe 2-0 face au Brésil et quitte le Mondial au Qatar.",
+      "react": "Tête haute les petits Lions 🦁",
+      "source": "Sport News Africa · Foot Mercato"
+    }
+  ]
+}
