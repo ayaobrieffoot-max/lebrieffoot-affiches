@@ -1,0 +1,40 @@
+{
+  "date": "Mardi 8 décembre 2026",
+  "items": [
+    {
+      "tag": "Ligue 1",
+      "title": "L'OM dauphin au bout du temps",
+      "detail": "Höjbjerg punit Nice à la 94e (1-0), Marseille passe 2e derrière Paris.",
+      "react": "Le Vélodrome a eu chaud ! 🔥",
+      "source": "Canal Supporters · Lensois.com"
+    },
+    {
+      "tag": "Ligue des champions",
+      "title": "Le PSG à Villa Park ce soir",
+      "detail": "2e avec 13 pts, Paris défie Aston Villa à 21 h pour viser le top 8.",
+      "react": "3 points ramenés de Birmingham ? 🤔",
+      "source": "PSG.fr · Méditerranée"
+    },
+    {
+      "tag": "Liga",
+      "title": "Raphinha, 100 buts et le Barça",
+      "detail": "Doublé du Brésilien face au Celta (4-1), le Barça compte 9 pts d'avance.",
+      "react": "Madrid, tu suis toujours ? 👀",
+      "source": "101 Great Goals · Karlobag"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Barcola exclu, Liverpool coule",
+      "detail": "Chelsea écrase les Reds 3-0, le Français prend un rouge après 1 h de jeu.",
+      "react": "Bradley, ce rouge était évitable 🟥",
+      "source": "Al Jazeera · Ahram Online"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Gabriel sauve Arsenal à Spurs",
+      "detail": "Le défenseur arrache le nul dans le derby, les Gunners calent encore.",
+      "react": "Le leader tousse, on s'inquiète ? 😬",
+      "source": "The National · Al Jazeera"
+    }
+  ]
+}
