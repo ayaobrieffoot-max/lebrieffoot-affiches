@@ -1,0 +1,40 @@
+{
+  "date": "Jeudi 10 décembre 2026",
+  "items": [
+    {
+      "tag": "Ligue des champions",
+      "title": "Thauvin régale, Lens cartonne",
+      "detail": "Doublé de Thauvin contre Bodø/Glimt (4-0), record du RC Lens en C1.",
+      "react": "Les Sang et Or y croient ! 🔴🟡",
+      "source": "Eurosport · Foot Mercato"
+    },
+    {
+      "tag": "Ligue des champions",
+      "title": "Mbappé fait tomber Arsenal",
+      "detail": "Doublé du Français : le Real s'impose 4-2 à l'Emirates, 6 buts en 45 min.",
+      "react": "Les Gunners ont vu passer un TGV 🚄",
+      "source": "TNT Sports · Ahram Online"
+    },
+    {
+      "tag": "Mondial U17",
+      "title": "Bleuets et Lionceaux en demies",
+      "detail": "France-Italie et Sénégal-Espagne ce jeudi à Doha, finale dimanche.",
+      "react": "Et si c'était France-Sénégal ? 👀",
+      "source": "Seneplus · Footeo"
+    },
+    {
+      "tag": "Ligue des champions",
+      "title": "Pacho sauve Paris à Villa Park",
+      "detail": "Mené depuis la 35e, le PSG égalise à la 88e (1-1) chez Aston Villa.",
+      "react": "Chaud, mais Paris ne perd pas 😮‍💨",
+      "source": "France 24 · ESPN"
+    },
+    {
+      "tag": "Ligue des champions",
+      "title": "Ueda, et Lille respire",
+      "detail": "But dès la 3e minute à Stuttgart (0-1), le LOSC se relance en C1.",
+      "react": "3 minutes et rideau, efficace ! 🎯",
+      "source": "Eurosport · ESPN"
+    }
+  ]
+}
