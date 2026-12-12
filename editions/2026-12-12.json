@@ -1,0 +1,40 @@
+{
+  "date": "Samedi 12 décembre 2026",
+  "items": [
+    {
+      "tag": "Ligue 1",
+      "title": "Derby : Fabian Ruiz est prêt",
+      "detail": "PSG – Paris FC ce samedi à 17h15 au Parc : le milieu espagnol est apte.",
+      "react": "Le Paris FC tremble déjà ? 😏",
+      "source": "VIPSG · But! Football Club"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "Auxerre sauvé par un csc",
+      "detail": "Diallo ouvre pour Toulouse (49e), Tapé marque contre son camp : 1-1.",
+      "react": "Toulouse s'en mord les doigts 😬",
+      "source": "Le Quotidien du Sport · Sofascore"
+    },
+    {
+      "tag": "Ligue 2",
+      "title": "Nantes cale contre Annecy",
+      "detail": "2-2 pour le dernier match de l'année à la Beaujoire. Les Canaris 12es.",
+      "react": "Les Canaris font du surplace 🐤😅",
+      "source": "Foot Mercato · Ouest-France"
+    },
+    {
+      "tag": "CAN 2027",
+      "title": "Trois ouvertures pour la CAN",
+      "detail": "Kenya, Tanzanie et Ouganda auront chacun leur fête, une première.",
+      "react": "Trois fois la fête, qui dit mieux ? 🎉",
+      "source": "Afrik-Foot · wiwsport"
+    },
+    {
+      "tag": "Liga",
+      "title": "Mourinho couvre Vinicius",
+      "detail": "Écarté contre Arsenal, Vini jouera face à Osasuna : « il le mérite ».",
+      "react": "Vini va répondre sur le terrain ? 🔥",
+      "source": "El Español · Flashscore"
+    }
+  ]
+}
