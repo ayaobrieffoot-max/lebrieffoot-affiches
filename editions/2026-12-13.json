@@ -1,0 +1,40 @@
+{
+  "date": "Dimanche 13 décembre 2026",
+  "items": [
+    {
+      "tag": "Ligue 1",
+      "title": "Le derby de Paris pour le PSG",
+      "detail": "Vitinha (sp) et Ndjantou font plier le Paris FC 2-0 au Parc.",
+      "react": "Le Paris FC, c'est pour quand ? 😏",
+      "source": "Foot01 · VIPSG"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "Lens fait tomber Nice 2-1",
+      "detail": "Sotoca et Baidoo frappent, Clauss réduit trop tard pour les Aiglons.",
+      "react": "Les Sang et Or ont faim ! 🔴🟡",
+      "source": "Foot01 · Footeo"
+    },
+    {
+      "tag": "Premier League",
+      "title": "City-Chelsea : 3-3 de folie",
+      "detail": "Colwill marque des deux côtés : son csc (84e) prive les Blues du succès.",
+      "react": "Colwill, agent double ? 🕵️😂",
+      "source": "Sports Mole · 101 Great Goals"
+    },
+    {
+      "tag": "Liga",
+      "title": "Le Barça en colle 6 à Málaga",
+      "detail": "Doublés de Fermín et Gabriel Jesus : 11 points d'avance sur le Real.",
+      "react": "Le Real, tu suis toujours ? 👀",
+      "source": "SuperSport · beIN Sports"
+    },
+    {
+      "tag": "Coupe CAF",
+      "title": "Le CRB étrille Red Arrows 4-0",
+      "detail": "Les Algériens relancent le groupe C : 4 clubs à 3 pts, dont Maniema.",
+      "react": "Le Chabab sort les crocs ! 🔥",
+      "source": "Sport News Africa · GhanaSoccernet"
+    }
+  ]
+}
