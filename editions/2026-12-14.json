@@ -1,0 +1,40 @@
+{
+  "date": "Lundi 14 décembre 2026",
+  "items": [
+    {
+      "tag": "Ligue 1",
+      "title": "Gouiri offre l'Olympico à l'OM",
+      "detail": "Doublé de l'ex-Lyonnais (dont un sp) : l'OM gagne 2-1 à Lyon, 2e à 8 pts.",
+      "react": "Gouiri, l'ex qui fait mal 😬🔵",
+      "source": "Lyonfoot · Actu-Football"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "Rennes renverse Monaco 4-2",
+      "detail": "Nagida signe 3 passes décisives, Balogun auteur d'un doublé pour rien.",
+      "react": "Nagida, le GPS rennais 📍🔥",
+      "source": "Le Quotidien du Sport · SNA"
+    },
+    {
+      "tag": "Mondial U17",
+      "title": "Le Sénégal prend le bronze",
+      "detail": "Les Lionceaux battent la France 1-0, 8e but de Sega Fall Mbodji.",
+      "react": "Les Lionceaux rugissent ! 🦁🇸🇳",
+      "source": "Africa Radio · AfricaSoccer"
+    },
+    {
+      "tag": "Liga",
+      "title": "Le Real atomise Osasuna 5-0",
+      "detail": "Mbappé (sp), Bernardo, Güler, Vinicius et Espí : 8 pts derrière le Barça.",
+      "react": "Le Real se réveille enfin ? 👀",
+      "source": "Prensa Latina · La DH"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Mateta fait plier Man United",
+      "detail": "Doublé du Français : Palace gagne 2-1 et rejoint United au classement.",
+      "react": "United, ça devient grave… 😅",
+      "source": "VAVEL · Crystal Palace FC"
+    }
+  ]
+}
