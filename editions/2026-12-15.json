@@ -1,0 +1,40 @@
+{
+  "date": "Mardi 15 décembre 2026",
+  "items": [
+    {
+      "tag": "Intercontinentale",
+      "title": "PSG-Sundowns, finale demain",
+      "detail": "Sundowns a sorti Palmeiras aux tirs au but (5-4). Finale mercredi au Qatar.",
+      "react": "L'Afrique peut-elle choquer Paris ? 🌍",
+      "source": "DAZN · Sport News Africa"
+    },
+    {
+      "tag": "Coupe de France",
+      "title": "Milizac rêve face au PSG",
+      "detail": "Le club breton de N2 défiera Paris en 32es de finale de Coupe de France.",
+      "react": "Le petit poucet y croit ! 🏰⚽",
+      "source": "Maxifoot · CulturePSG"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Hull fait tomber Tottenham",
+      "detail": "2-0 : csc de Kinsky et péno de McBurnie. Les Tigers grimpent à la 6e place.",
+      "react": "Spurs, cadeaux de Noël en avance 🎁",
+      "source": "Gulf News · beIN Sports"
+    },
+    {
+      "tag": "Serie A",
+      "title": "Monza renverse la Juventus",
+      "detail": "1-2 à Turin : Touré égalise, Gatti marque contre son camp à la 87e.",
+      "react": "Spalletti, ça chauffe à Turin 🔥👀",
+      "source": "BeSoccer · DAZN"
+    },
+    {
+      "tag": "Coupe du Roi",
+      "title": "Le Barça à Saragosse ce soir",
+      "detail": "16es de finale chez le Real Zaragoza, pensionnaire de 3e division.",
+      "react": "Piège ou promenade ? 🤔",
+      "source": "Khel Now · FC Barcelona"
+    }
+  ]
+}
