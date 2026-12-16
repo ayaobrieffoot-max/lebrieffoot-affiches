@@ -1,0 +1,40 @@
+{
+  "date": "Mercredi 16 décembre 2026",
+  "items": [
+    {
+      "tag": "Intercontinentale",
+      "title": "PSG-Sundowns : c'est ce soir",
+      "detail": "Finale à 17 h (heure de Paris) au Qatar, Paris remet son titre en jeu.",
+      "react": "Paris garde sa couronne ? 👑🔥",
+      "source": "Flashscore · Al Jazeera"
+    },
+    {
+      "tag": "League Cup",
+      "title": "Cherki régale, City en demies",
+      "detail": "Le Français enroule un bijou, City écrase Bradford 5-0.",
+      "react": "Cherki, patron des Citizens ? 🇫🇷✨",
+      "source": "beIN Sports · Yahoo Sports"
+    },
+    {
+      "tag": "Coupe du Roi",
+      "title": "Le Barça déroule à Saragosse",
+      "detail": "Victoire 3-0 chez le Real Zaragoza, direction les 8es de finale.",
+      "react": "Qui peut arrêter ce Barça ? 🔥",
+      "source": "ESPN · VAVEL"
+    },
+    {
+      "tag": "Coupe du Roi",
+      "title": "Antequera sort Villarreal !",
+      "detail": "Le club de 3e division gagne 4-2 aux tirs au but après le 1-1.",
+      "react": "La magie de la Coupe ✨😱",
+      "source": "ESPN · ElDesmarque"
+    },
+    {
+      "tag": "Coupe d'Italie",
+      "title": "Bologne passe, l'Inter attend",
+      "detail": "Skorupski décisif aux tirs au but face à Palerme après le 1-1.",
+      "react": "Bologne peut faire tomber l'Inter ? 🤔",
+      "source": "LaPresse · Foot Mercato"
+    }
+  ]
+}
