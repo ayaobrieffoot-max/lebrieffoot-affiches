@@ -1,0 +1,40 @@
+{
+  "date": "Jeudi 17 décembre 2026",
+  "items": [
+    {
+      "tag": "Intercontinentale",
+      "title": "Le PSG garde sa couronne",
+      "detail": "2-0 face aux Mamelodi Sundowns : Torres et Ndjantou offrent le doublé.",
+      "react": "Qui peut encore arrêter Paris ? 🏆",
+      "source": "Ouest-France · Culture PSG"
+    },
+    {
+      "tag": "PSG",
+      "title": "Ndjantou, le joker parfait",
+      "detail": "Entré à la 84e, le jeune de 19 ans marque en solo. 2 buts en 2 matchs.",
+      "react": "Le coaching de Lucho, validé ? 🃏🔥",
+      "source": "Maxifoot · VIPSG"
+    },
+    {
+      "tag": "League Cup",
+      "title": "Muñoz qualifie Liverpool",
+      "detail": "Doublé de Victor Muñoz, 4-2 contre Bournemouth : les Reds en demies.",
+      "react": "Bournemouth a fait peur à la fin 😅",
+      "source": "beFoot · ESPN"
+    },
+    {
+      "tag": "Coupe du Roi",
+      "title": "Quadruplé d'Ortiz à l'Atlético",
+      "detail": "5-0 à Arosa (D4) : Arnau Ortiz marque 4 fois en 23 minutes.",
+      "react": "Pauvre gardien d'Arosa… 😳",
+      "source": "Foot Mercato · La DH"
+    },
+    {
+      "tag": "Coupe d'Italie",
+      "title": "De Gea élimine Naples",
+      "detail": "1-1 puis tirs au but : De Gea arrête 2 penalties, la Fiorentina en quarts.",
+      "react": "De Gea, toujours le patron ? 🧤",
+      "source": "Sky TG24 · Sbircia la Notizia"
+    }
+  ]
+}
