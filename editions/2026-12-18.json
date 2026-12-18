@@ -1,0 +1,40 @@
+{
+  "date": "Vendredi 18 décembre 2026",
+  "items": [
+    {
+      "tag": "Ligue 1",
+      "title": "La DNCG retire un point à l'OM",
+      "detail": "Mais Marseille peut recruter librement cet hiver et reste 2e de L1.",
+      "react": "Un point en moins, mercato en plus 😅",
+      "source": "Foot Mercato · Foot Marseille"
+    },
+    {
+      "tag": "Ligue Conférence",
+      "title": "Monaco en démonstration : 6-0",
+      "detail": "Six buteurs différents face à Lincoln : l'ASM finit 1re et file en 8es.",
+      "react": "Lincoln a compté jusqu'à 6 😂⚽",
+      "source": "Ouest-France · Befoot"
+    },
+    {
+      "tag": "League Cup",
+      "title": "Barry porte Everton en demies",
+      "detail": "Doublé du Français, 4-0 à Fleetwood. Prochain défi : Manchester City.",
+      "react": "Deschamps, tu notes ? 👀🇫🇷",
+      "source": "TNT Sports · Yahoo Sports"
+    },
+    {
+      "tag": "Coupe du Roi",
+      "title": "Real en 8es, Endrick veut partir",
+      "detail": "3-1 à Ávila (D4), puis le Brésilien réclame du temps de jeu ailleurs.",
+      "react": "Mourinho, tu le laisses filer ? 🤷‍♂️",
+      "source": "Befoot · Le Journal du Real"
+    },
+    {
+      "tag": "Foot africain",
+      "title": "Essende, 20 buts et n°1 africain",
+      "detail": "Le Léopard de Young Boys domine les buteurs africains d'Europe.",
+      "react": "Les Léopards tiennent leur 9 ? 🐆🔥",
+      "source": "Afrik-Foot · Sport News Africa"
+    }
+  ]
+}
