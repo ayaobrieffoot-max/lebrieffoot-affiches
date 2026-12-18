@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body { font-family: 'Inter', sans-serif; background: #04140c; color: #fff; position: relative; }
+  .bg { position: absolute; inset: -120px; will-change: transform;
+    background:
+      radial-gradient(ellipse 800px 600px at 85% 0%, rgba(255,206,0,.30), transparent 60%),
+      radial-gradient(ellipse 700px 700px at 0% 100%, rgba(210,16,52,.32), transparent 60%),
+      repeating-linear-gradient(90deg, #06301a 0 135px, #052914 135px 270px); }
+  .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(4,20,12,.25) 0%, rgba(4,20,12,.70) 45%, rgba(4,20,12,.90) 100%); }
+  .stripes { position: absolute; top: 0; right: 0; width: 400px; height: 400px; overflow: hidden; }
+  .stripes span { position: absolute; width: 700px; height: 36px; left: -60px; transform: rotate(45deg); }
+  .stripes span:nth-child(1) { top: 110px; background: #ffce00; }
+  .stripes span:nth-child(2) { top: 162px; background: #006a4e; }
+  .stripes span:nth-child(3) { top: 214px; background: #d21034; }
+  .scene { position: absolute; inset: 0; opacity: 0; }
+  .brand { position: absolute; top: 60px; left: 70px; font-family: 'Anton'; font-size: 40px; letter-spacing: 2px; }
+  .brand b { color: #ffce00; font-weight: 400; }
+  .anton { font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; }
+
+  /* intro */
+  #intro .kick { position: absolute; top: 270px; left: 80px; font-weight: 800; font-size: 36px; letter-spacing: 8px; color: #ffce00; }
+  #intro .big { position: absolute; top: 340px; left: 72px; font-size: 190px; line-height: .92; }
+  #intro .big .y { color: #ffce00; }
+  #intro .amm { position: absolute; top: 720px; left: 80px; background: #fff; color: #04140c; padding: 8px 24px; font-size: 80px; }
+  #intro .date { position: absolute; top: 880px; left: 80px; font-weight: 700; font-size: 42px; letter-spacing: 5px; text-transform: uppercase; color: #dfe9e3; }
+  #intro .hook { position: absolute; top: 1040px; left: 80px; right: 80px; background: #ffce00; color: #04140c; border-radius: 26px; padding: 26px 38px; font-weight: 800; font-size: 44px; }
+
+  /* info */
+  .info .counter { position: absolute; top: 130px; left: 70px; font-weight: 800; font-size: 30px; letter-spacing: 6px; color: #b9cdbf; }
+  .info .num { position: absolute; top: 200px; left: 70px; width: 200px; height: 200px; border-radius: 32px; display: flex; align-items: center; justify-content: center; font-size: 160px; color: #04140c; }
+  .info .tag { position: absolute; top: 450px; left: 70px; font-weight: 800; font-size: 40px; letter-spacing: 7px; color: #ffce00; text-transform: uppercase; }
+  .info .title { position: absolute; top: 515px; left: 70px; right: 70px; font-size: 104px; line-height: 1.0; }
+  .info .detail { position: absolute; left: 70px; right: 70px; font-size: 46px; line-height: 1.3; font-weight: 500; color: #e8f0eb; }
+  .info .react { position: absolute; left: 70px; max-width: 940px; background: #ffce00; color: #04140c; border-radius: 999px; padding: 22px 40px; font-weight: 800; font-size: 44px; }
+  .info .src { position: absolute; bottom: 130px; left: 70px; font-size: 30px; color: #9fb5a7; }
+  .info .bar { position: absolute; bottom: 70px; left: 70px; right: 70px; height: 12px; border-radius: 6px; background: rgba(255,255,255,.15); overflow: hidden; }
+  .info .bar i { display: block; height: 100%; background: #ffce00; width: 0; }
+
+  /* outro : l'affiche du jour (même format 4:5) en plein cadre */
+  #outro .poster { position: absolute; top: 0; left: 0; width: 1080px; height: 1350px; }
+</style>
+</head>
+<body>
+<div class="bg" id="bg"></div><div class="shade"></div>
+<div class="stripes"><span></span><span></span><span></span></div>
+
+<div class="scene" id="intro">
+  <div class="kick">● LES 5 INFOS FOOT DU JOUR</div>
+  <div class="big anton"><span id="w1">LE BRIEF</span><br><span class="y" id="w2">FOOT</span></div>
+  <div class="amm anton">D'AMM</div>
+  <div class="date">{{DATE}}</div>
+  <div class="hook">Reste jusqu'au bout : le récap complet t'attend à la fin 👀</div>
+</div>
+
+{{INFOS}}
+
+<div class="scene" id="outro">
+  <img class="poster" src="{{POSTER}}">
+</div>
+
+<script>
+const T = {{TIMING}};  // {intro, info, outro}
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const ease = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const back = (x) => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+function show(el, p, dx = 0, dy = 60, scale = false) {
+  if (!el) return;
+  el.style.opacity = clamp(p * 1.4);
+  const s = scale ? (0.4 + 0.6 * back(p)) : 1;
+  el.style.transform = `translate(${dx * (1 - ease(p))}px, ${dy * (1 - ease(p))}px) scale(${s})`;
+}
+// P : progression d'une animation prévue pour le format long (15 s / info), mise à l'échelle par f
+const P = (l, start, dur, f) => (l - start * f) / Math.max(0.22, dur * f);
+function sceneAlpha(el, local, dur) {
+  const fd = Math.min(0.35, dur * 0.07);
+  const a = Math.min(clamp(local / fd), clamp((dur - local) / fd));
+  el.style.opacity = a;
+  return a;
+}
+window.render = function (t) {
+  document.getElementById('bg').style.transform = `translate(${Math.sin(t / 7) * 40}px, ${Math.cos(t / 9) * 40}px) scale(1.05)`;
+  document.querySelectorAll('.scene').forEach(s => s.style.opacity = 0);
+  // intro
+  if (t < T.intro) {
+    const el = document.getElementById('intro'); const l = t; const f = T.intro / 6;
+    sceneAlpha(el, l, T.intro);
+    show(el.querySelector('.kick'), P(l, 0, 0.5, f), -80, 0);
+    show(document.getElementById('w1'), P(l, 0.2, 0.5, f), 0, 0, true);
+    show(document.getElementById('w2'), P(l, 0.6, 0.5, f), 0, 0, true);
+    document.getElementById('w1').style.display = document.getElementById('w2').style.display = 'inline-block';
+    show(el.querySelector('.amm'), P(l, 1.0, 0.5, f), -200, 0);
+    show(el.querySelector('.date'), P(l, 1.3, 0.6, f));
+    show(el.querySelector('.hook'), P(l, 2.2, 0.6, f), 0, 120, true);
+    return;
+  }
+  let u = t - T.intro;
+  const infos = document.querySelectorAll('.info');
+  const k = Math.floor(u / T.info);
+  if (k < infos.length) {
+    const el = infos[k]; const l = u - k * T.info; const f = T.info / 15;
+    sceneAlpha(el, l, T.info);
+    show(el.querySelector('.counter'), P(l, 0, 0.5, f), -80, 0);
+    show(el.querySelector('.num'), P(l, 0.1, 0.6, f), 0, 0, true);
+    show(el.querySelector('.tag'), P(l, 0.6, 0.5, f), -100, 0);
+    el.querySelectorAll('.title .w').forEach((w, i) => show(w, P(l, 0.9 + i * 0.12, 0.45, f), 0, 80));
+    show(el.querySelector('.detail'), P(l, 2.6, 0.7, f));
+    show(el.querySelector('.react'), P(l, 5.0, 0.6, f), 0, 0, true);
+    show(el.querySelector('.src'), P(l, 6.0, 0.6, f));
+    el.querySelector('.bar i').style.width = (clamp(l / T.info) * 100) + '%';
+    el.querySelector('.num').style.transform += ` rotate(${Math.sin(l * 2) * 2}deg)`;
+    return;
+  }
+  u -= infos.length * T.info;
+  const el = document.getElementById('outro');
+  sceneAlpha(el, u, T.outro + 0.35);
+  const f = T.outro / 12;
+  show(el.querySelector('.head'), P(u, 0, 0.6, f), 0, -80, true);
+  const p = el.querySelector('.poster');
+  p.style.opacity = clamp(P(u, 0.4, 0.6, f));
+  p.style.transform = `scale(${0.94 + 0.06 * ease(P(u, 0.4, 1.2, f))})`;
+  show(el.querySelector('.cta'), P(u, 1.5, 0.6, f), 0, 80);
+};
+window.layout = function () {
+  // place détail / réaction sous le titre selon sa hauteur réelle
+  document.querySelectorAll('.info').forEach(el => {
+    const ti = el.querySelector('.title');
+    const bottom = ti.offsetTop + ti.offsetHeight;
+    const d = el.querySelector('.detail'); d.style.top = (bottom + 36) + 'px';
+    el.querySelector('.react').style.top = (d.offsetTop + d.offsetHeight + 44) + 'px';
+  });
+};
+</script>
+</body>
+</html>

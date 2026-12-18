@@ -1,6 +1,9 @@
-"""Génère la vidéo TikTok du jour (1080x1920, 20 s) à partir du JSON d'édition et de l'affiche.
+"""Génère la vidéo du jour (20 s) à partir du JSON d'édition et de l'affiche.
 
-Usage : python3 outil/video.py editions/AAAA-MM-JJ.json affiches/AAAA-MM-JJ.jpg videos/AAAA-MM-JJ.mp4
+Usage :
+  TikTok   (1080x1920, 9:16) : python3 outil/video.py editions/AAAA-MM-JJ.json affiches/AAAA-MM-JJ.jpg videos/AAAA-MM-JJ.mp4
+  Facebook (1080x1350, 4:5)  : python3 outil/video.py editions/AAAA-MM-JJ.json affiches/AAAA-MM-JJ.jpg videos/AAAA-MM-JJ-facebook.mp4 facebook
+  (le format Facebook convient aussi au fil Instagram)
 
 Structure : intro 2 s, 5 infos de 3 s, récap (affiche) 3 s. Musique chill générée par le script
 (aucun son protégé), avec un « whoosh » à chaque changement de scène.
@@ -20,10 +23,11 @@ FPS = 25
 TIMING = {"intro": 2.0, "info": 3.0, "outro": 3.0}  # 20 s au total
 COULEURS = ["#ffce00", "#ffffff", "#d21034", "#ffffff", "#ffce00"]
 SR = 44100
+FORMATS = {"tiktok": ("video.html", 1080, 1920), "facebook": ("video_facebook.html", 1080, 1350)}
 
 
-def construire_html(data: dict, poster: Path) -> str:
-    gabarit = (ICI / "video.html").read_text(encoding="utf-8")
+def construire_html(data: dict, poster: Path, fmt: str = "tiktok") -> str:
+    gabarit = (ICI / FORMATS[fmt][0]).read_text(encoding="utf-8")
     blocs = []
     for i, it in enumerate(data["items"][:5], start=1):
         mots = "".join('<span class="w" style="display:inline-block">%s&nbsp;</span>' % html.escape(m)
@@ -169,12 +173,16 @@ def main() -> None:
     data = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     poster = Path(sys.argv[2])
     sortie = Path(sys.argv[3])
+    fmt = sys.argv[4] if len(sys.argv) > 4 else "tiktok"
+    if fmt not in FORMATS:
+        sys.exit("format inconnu : %s (tiktok ou facebook)" % fmt)
+    _, largeur, hauteur = FORMATS[fmt]
     sortie.parent.mkdir(parents=True, exist_ok=True)
     n = len(data["items"][:5])
     duree = duree_totale(n)
-    page_html = ICI / "_video.html"
-    page_html.write_text(construire_html(data, poster), encoding="utf-8")
-    audio = ICI / "_musique.wav"
+    page_html = ICI / ("_video_%s.html" % fmt)
+    page_html.write_text(construire_html(data, poster, fmt), encoding="utf-8")
+    audio = ICI / ("_musique_%s.wav" % fmt)
     coupures = [TIMING["intro"] + k * TIMING["info"] for k in range(n + 1)]
     musique(duree, coupures, audio)
 
@@ -187,7 +195,7 @@ def main() -> None:
     )
     with sync_playwright() as p:
         nav = p.chromium.launch(executable_path="/usr/bin/google-chrome")
-        page = nav.new_page(viewport={"width": 1080, "height": 1920})
+        page = nav.new_page(viewport={"width": largeur, "height": hauteur})
         page.goto(page_html.as_uri())
         page.wait_for_timeout(600)
         page.evaluate("layout()")
