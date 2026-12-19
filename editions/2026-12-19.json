@@ -1,0 +1,40 @@
+{
+  "date": "Samedi 19 décembre 2026",
+  "items": [
+    {
+      "tag": "Coupe de France",
+      "title": "Bayonne (N1) sort Angers 3-0",
+      "detail": "Fortunato, Koné puis Nfati : le club de L1 tombe d'entrée.",
+      "react": "Angers, la magie de la Coupe ? 😅🏆",
+      "source": "Befoot · beIN Sports"
+    },
+    {
+      "tag": "Coupe de France",
+      "title": "Nantes humilié à Versailles",
+      "detail": "3-0 face au 4e de Ligue 3, avec un but contre son camp de Dupé.",
+      "react": "Les Canaris finissent 2026 en cage 🐤",
+      "source": "Ouest-France · Befoot"
+    },
+    {
+      "tag": "Coupe de France",
+      "title": "Nice gagne le choc face au TFC",
+      "detail": "Diop, Abdi puis Ngoumou contre son club formateur : 3-1.",
+      "react": "Ngoumou, pas de pitié pour l'ex 😏",
+      "source": "Befoot · beIN Sports"
+    },
+    {
+      "tag": "Bundesliga",
+      "title": "Upamecano buteur, Bayern gagne",
+      "detail": "Díaz puis le Bleu : 2-0 contre Brême pour finir 2026.",
+      "react": "Upa, défenseur ou attaquant ? 🇫🇷🔥",
+      "source": "Abendzeitung · ESPN"
+    },
+    {
+      "tag": "Coupe CAF",
+      "title": "Belouizdad bat Maniema Union",
+      "detail": "2-0 à Alger : le CRB prend la tête du groupe C, les Congolais en crise.",
+      "react": "Maniema, on se réveille quand ? 🇨🇩⏰",
+      "source": "Competition.dz · Actualite.cd"
+    }
+  ]
+}
