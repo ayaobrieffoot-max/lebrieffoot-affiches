@@ -1,0 +1,40 @@
+{
+  "date": "Dimanche 20 décembre 2026",
+  "items": [
+    {
+      "tag": "Coupe de France",
+      "title": "Le PSG cartonne Milizac 6-0",
+      "detail": "Doublé d'Akliouche, puis Ndjantou, Torres, Idder et Mayulu.",
+      "react": "Respect Milizac, quelle soirée ! 👏",
+      "source": "Ouest-France · Foot Mercato"
+    },
+    {
+      "tag": "Coupe de France",
+      "title": "Auxerre et Brest ont tremblé",
+      "detail": "L'AJA sort Cosne (R1) aux tirs au but, Baldé sauve Brest à la 91e.",
+      "react": "Les amateurs ont fait suer la L1 😅",
+      "source": "Foot Mercato · Footeo"
+    },
+    {
+      "tag": "Liga",
+      "title": "Raphinha lance le Barça, 3-0",
+      "detail": "Doublé en 5 min contre la Real Sociedad, à 10 : 12e victoire de rang.",
+      "react": "Le Real, ça va suivre longtemps ? 👀",
+      "source": "Goal · Footeo"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Gakpo crucifie Tottenham",
+      "detail": "Doublé du Néerlandais : Liverpool bat les Spurs 2-1 et monte 3e.",
+      "react": "Les Spurs, toujours le même film 🍿",
+      "source": "Sky Sports · TNT Sports"
+    },
+    {
+      "tag": "Ligue des champions CAF",
+      "title": "Le MC Alger gagne à Tunis",
+      "detail": "1-0 chez le Club Africain grâce à Naidji : le Mouloudia 2e du groupe B.",
+      "react": "Le Mouloudia fait le job ! 🇩🇿💪",
+      "source": "Africa Top Sports · Afreeque"
+    }
+  ]
+}
