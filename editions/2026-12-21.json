@@ -1,0 +1,40 @@
+{
+  "date": "Lundi 21 décembre 2026",
+  "items": [
+    {
+      "tag": "Coupe de France",
+      "title": "Sochaux fait tomber le Paris FC",
+      "detail": "Sochaux (L2) gagne 3-2 à Paris, Djoco signe un doublé.",
+      "react": "Le Paris FC, déjà en vacances ? 🎄😅",
+      "source": "FFF · Lensois.com"
+    },
+    {
+      "tag": "Coupe de France",
+      "title": "L'OM déroule, l'OL a tremblé",
+      "detail": "5-0 à Castanet avec un doublé de Gouiri ; Lyon passe Nancy aux t.a.b.",
+      "react": "Lyon, ça passe… mais de justesse 😬",
+      "source": "FFF · Peuple-Vert"
+    },
+    {
+      "tag": "Liga",
+      "title": "Mbappé fête ses 28 ans en doublé",
+      "detail": "Le Real s'impose 3-0 à La Corogne, Bellingham signe le 3e but.",
+      "react": "Joyeux anniv, Kylian ! 🎂🔥",
+      "source": "Real Madrid · Ouest-France"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Man United lanterne rouge",
+      "detail": "Battu 3-2 par Arsenal malgré un doublé de Bruno Fernandes : United est 20e.",
+      "react": "Noël au fond du classement 🎄😬",
+      "source": "ESPN · Fox Sports"
+    },
+    {
+      "tag": "Coupe de la CAF",
+      "title": "Al Ahly fait plier le Raja",
+      "detail": "3-1 au Caire avec deux buts en fin de match : 9 pts sur 9 en groupe A.",
+      "react": "Le Raja doit vite se relever 😤",
+      "source": "CAF · APA News"
+    }
+  ]
+}
