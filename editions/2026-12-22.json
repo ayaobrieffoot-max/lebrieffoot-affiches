@@ -1,0 +1,40 @@
+{
+  "date": "Mardi 22 décembre 2026",
+  "items": [
+    {
+      "tag": "Coupe de France",
+      "title": "16es : l'OL file à Endoume",
+      "detail": "Les 9-10 janvier : PSG à Concarneau, OM à Thaon, derby Brest-Rennes.",
+      "react": "Lyon à Marseille, piège en vue ? 👀",
+      "source": "Foot01 · Morning Foot"
+    },
+    {
+      "tag": "PSG",
+      "title": "Le PSG au repos jusqu'au 29",
+      "detail": "Luis Enrique offre 9 jours de vacances, reprise le 30 avant Lens-PSG.",
+      "react": "Bonne trêve… Lens vous attend ! 😏",
+      "source": "Paris Fans · Kick Football"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Villa fait tomber Chelsea",
+      "detail": "Doublé d'Alysson, 2 buts refusés aux Blues : Villa monte 7e.",
+      "react": "Chelsea, Noël sans cadeau 🎁😬",
+      "source": "Aston Villa · Sky Sports"
+    },
+    {
+      "tag": "RDC",
+      "title": "Une Cité du foot pour la RDC",
+      "detail": "Reçu par Tshisekedi, Infantino annonce le projet et salue les Léopards.",
+      "react": "Les Léopards voient grand ! 🐆🇨🇩",
+      "source": "Radio Okapi · Afreeque"
+    },
+    {
+      "tag": "Liga",
+      "title": "Nico Williams renverse le Betis",
+      "detail": "À 10 contre 11, l'Athletic gagne 2-1 sur un coup franc de Nico à la 66e.",
+      "react": "À 10, c'est encore plus beau ! 🔥",
+      "source": "Infobae · LaLiga Update"
+    }
+  ]
+}
