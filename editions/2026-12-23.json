@@ -1,0 +1,40 @@
+{
+  "date": "Mercredi 23 décembre 2026",
+  "items": [
+    {
+      "tag": "OM",
+      "title": "OM : 80 M€ de pertes par an",
+      "detail": "Stéphane Richard charge 10 ans de gestion et veut un club plus rentable.",
+      "react": "Qui va payer l'addition ? 💸😅",
+      "source": "Eurosport · Ouest-France"
+    },
+    {
+      "tag": "Supercoupe d'Italie",
+      "title": "La Lazio fait tomber l'Inter",
+      "detail": "Doublé d'Isaksen à San Siro (2-1) : Thuram et Pavard sans trophée.",
+      "react": "Gattuso fait la fête à Milan ! 🦅🏆",
+      "source": "AGI · Goal"
+    },
+    {
+      "tag": "Real Madrid",
+      "title": "Vini, le message qui fait jaser",
+      "detail": "Peu utilisé par Mourinho, il file au Brésil : « une semaine en paix ».",
+      "react": "Mourinho a bien lu le message ? 📱😏",
+      "source": "A Bola · CNN Brasil"
+    },
+    {
+      "tag": "Sélections",
+      "title": "Martinez prend les États-Unis",
+      "detail": "L'ex-coach de la Belgique et du Portugal remplace Pochettino jusqu'en 2030.",
+      "react": "Cap sur le Mondial 2030 ! 🇺🇸⚽",
+      "source": "U.S. Soccer · beIN Sports"
+    },
+    {
+      "tag": "Algérie",
+      "title": "La JSK tient le choc à Alger",
+      "detail": "Nul 1-1 face au CRB : la JSK reste seule en tête de la Ligue 1 algérienne.",
+      "react": "Les Canaris toujours au perchoir ! 🐤",
+      "source": "Horizons · Inter-Lignes"
+    }
+  ]
+}
