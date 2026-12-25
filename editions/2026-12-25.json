@@ -1,0 +1,40 @@
+{
+  "date": "Vendredi 25 décembre 2026",
+  "items": [
+    {
+      "tag": "PSG",
+      "title": "Luis Enrique répond à Mourinho",
+      "detail": "« Excuses ou résultats » : le coach du PSG rêve d'un duel face au Mou.",
+      "react": "Le Special One va répondre ? 🍿😏",
+      "source": "GOAL · ABC"
+    },
+    {
+      "tag": "PSG",
+      "title": "Digne cambriolé avant Noël",
+      "detail": "Chez lui à Neuilly en son absence ; un suspect de 17 ans interpellé.",
+      "react": "Courage Lucas, et bonnes fêtes 🙏",
+      "source": "Foot01 · A Bola"
+    },
+    {
+      "tag": "OM",
+      "title": "L'OM écrit à Canal+",
+      "detail": "Le club conteste les propos de Tony Chapron qui l'accuse de « tricher ».",
+      "react": "Ça chauffe sur les plateaux 🔥📺",
+      "source": "Maxifoot · Foot01"
+    },
+    {
+      "tag": "Botola",
+      "title": "Le Raja s'offre le derby 3-2",
+      "detail": "Mené 2-1, le Raja renverse le Wydad sur un penalty d'El Amloud à 90+1.",
+      "react": "Le Raja rit, le Wydad râle 😅🇲🇦",
+      "source": "H24info · Morocco World News"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Boxing Day : 7 matchs demain",
+      "detail": "Newcastle-Man City en clôture à 21 h, Liverpool se déplace à Hull.",
+      "react": "La dinde avec un Boxing Day ? 🦃⚽",
+      "source": "Premier League · Sports Illustrated"
+    }
+  ]
+}
