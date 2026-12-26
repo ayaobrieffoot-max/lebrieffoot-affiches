@@ -1,0 +1,40 @@
+{
+  "date": "Samedi 26 décembre 2026",
+  "items": [
+    {
+      "tag": "Ligue 1",
+      "title": "Droits TV : 4 clubs contre beIN",
+      "detail": "OM, Rennes, Lens et Paris FC demandent de geler le contrat avec beIN.",
+      "react": "Le feuilleton TV repart 📺🍿",
+      "source": "RMC Sport · Ouest-France"
+    },
+    {
+      "tag": "PSG",
+      "title": "Rab de vacances pour Paris",
+      "detail": "Reprise repoussée au 30 décembre, avant Lens-PSG le 3 janvier.",
+      "react": "Le Père Noël s'appelle Luis 🎅😄",
+      "source": "L'Équipe · Paris Supporters"
+    },
+    {
+      "tag": "Algérie",
+      "title": "L'USMA s'offre le derby d'Alger",
+      "detail": "2-0 face au MCA au 5-Juillet : l'USMA remonte à la 2e place.",
+      "react": "Alger voit rouge et noir 🔴⚫",
+      "source": "APS · Foot Africa"
+    },
+    {
+      "tag": "Chelsea",
+      "title": "Penders prolongé jusqu'en 2033",
+      "detail": "Le jeune gardien belge de Chelsea signe une année de contrat en plus.",
+      "react": "Les Diables tiennent leur mur 🧤🇧🇪",
+      "source": "Chelsea FC · La DH"
+    },
+    {
+      "tag": "Liga",
+      "title": "Le Barça passe Noël à +8",
+      "detail": "12 victoires de suite : le Barça devance le Real de 8 points à la trêve.",
+      "react": "Le Real a commandé un miracle ? 🎁😏",
+      "source": "ESPN · elDiario.es"
+    }
+  ]
+}
