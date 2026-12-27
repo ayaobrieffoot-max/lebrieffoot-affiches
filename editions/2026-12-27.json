@@ -1,0 +1,40 @@
+{
+  "date": "Dimanche 27 décembre 2026",
+  "items": [
+    {
+      "tag": "Bleus",
+      "title": "Thierno Barry rêve des Bleus",
+      "detail": "Le buteur d'Everton (7 buts en PL) a l'équipe de France en tête.",
+      "react": "Zizou, tu décroches ? 📞🇫🇷",
+      "source": "Maxifoot · Le Phocéen"
+    },
+    {
+      "tag": "Premier League",
+      "title": "City revient à 3 pts d'Arsenal",
+      "detail": "Haaland et Doku font tomber Newcastle 2-1 à St James' Park.",
+      "react": "Arsenal, ça sent le stress ? 😬",
+      "source": "Yahoo Sports · El Comercio"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Liverpool coince à Hull",
+      "detail": "Mac Allister ouvre, Egan égalise : 1-1 et les Reds lâchent du terrain.",
+      "react": "Hull, le nouveau piège à Reds ? 👀",
+      "source": "Liverpool FC · ESPN"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Aluko entre dans l'histoire",
+      "detail": "1er coach nigérian sur un banc de PL : 0-0 avec Ipswich contre Brentford.",
+      "react": "L'Afrique sur le banc, enfin ! 🇳🇬🔥",
+      "source": "Flashscore · Afrik-foot"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Brighton atomise Fulham 4-0",
+      "detail": "Doublé d'Hinshelwood : les Seagulls pointent à 4 pts d'Arsenal.",
+      "react": "Brighton, candidat au titre ? 🤔",
+      "source": "Naija News · Archysport"
+    }
+  ]
+}
