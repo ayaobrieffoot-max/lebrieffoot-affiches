@@ -1,0 +1,40 @@
+{
+  "date": "Mardi 29 décembre 2026",
+  "items": [
+    {
+      "tag": "Globe Soccer",
+      "title": "Mbappé, meilleur joueur du monde",
+      "detail": "Sacré à Dubaï aux Globe Soccer Awards, avec 3 trophées au total.",
+      "react": "Et le Ballon d'Or, alors ? 👑",
+      "source": "Goal · Gulf News"
+    },
+    {
+      "tag": "PSG",
+      "title": "Le PSG rafle tout à Dubaï",
+      "detail": "Meilleur club, Luis Enrique coach de l'année, Vitinha et Hakimi primés.",
+      "react": "Paris, capitale du foot ? 🔴🔵",
+      "source": "Goal · Gulf News"
+    },
+    {
+      "tag": "Côte d'Ivoire",
+      "title": "Drogba honoré pour sa carrière",
+      "detail": "La légende ivoirienne reçoit le Career Award à Dubaï.",
+      "react": "Respect éternel, Didier 🐘🇨🇮",
+      "source": "Goal · Vanguard"
+    },
+    {
+      "tag": "Égypte",
+      "title": "Al Ahly écrase Al Ittihad 3-0",
+      "detail": "Doublé de Zizo : les Rouges reviennent à 7 points de Pyramids.",
+      "react": "Pyramids, ça chauffe derrière ! 🔥",
+      "source": "Goal · Jadwal Live"
+    },
+    {
+      "tag": "Barça",
+      "title": "Yamal et Cubarsí récompensés",
+      "detail": "Meilleur joueur de Liga 2025-26 et meilleur espoir mondial 2026.",
+      "react": "Et Madrid, ça dit quoi ? 😏",
+      "source": "Goal · Gulf News"
+    }
+  ]
+}
