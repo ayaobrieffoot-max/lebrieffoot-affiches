@@ -1,0 +1,40 @@
+{
+  "date": "Mercredi 30 décembre 2026",
+  "items": [
+    {
+      "tag": "OM",
+      "title": "Le Levski file à son tour au TAS",
+      "detail": "Le club bulgare conteste ses sanctions UEFA après le match du Vélodrome.",
+      "react": "Le feuilleton continue… 🍿⚖️",
+      "source": "Foot Mercato · Le Phocéen"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "Pub virtuelle dès Brest-OM",
+      "detail": "L'Arcom autorise l'essai à la télé du 2 janvier jusqu'à juin 2028.",
+      "react": "Des pubs qui n'existent pas ? 🤯📺",
+      "source": "Entrevue · BeFoot"
+    },
+    {
+      "tag": "Premier League",
+      "title": "City muet, Donnarumma au banc",
+      "detail": "0-0 à Everton : Rulli, titulaire, sauve un point. City à 3 pts d'Arsenal.",
+      "react": "Gigio, il fait froid sur le banc ? 🥶",
+      "source": "Sky Sports · Foot01"
+    },
+    {
+      "tag": "Liga Portugal",
+      "title": "Benfica renverse le Sporting",
+      "detail": "Mené dès la 4e minute, Benfica gagne 3-1 et reste à 3 pts de Porto.",
+      "react": "Le Sporting, déjà hors course ? 😬",
+      "source": "beIN Sports · Portugoal"
+    },
+    {
+      "tag": "Foot africain",
+      "title": "Paulo Duarte quitte la Guinée",
+      "detail": "Le Portugais claque la porte du Syli, dénonçant des salaires impayés.",
+      "react": "Qui pour reprendre le Syli ? 🤔🐘",
+      "source": "Guinee360 · Seneweb"
+    }
+  ]
+}
