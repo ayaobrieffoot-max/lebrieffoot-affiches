@@ -1,0 +1,40 @@
+{
+  "date": "Vendredi 1er janvier 2027",
+  "items": [
+    {
+      "tag": "Ligue 1",
+      "title": "La Ligue 1 reprend, PSG à +9",
+      "detail": "Brest-OM samedi 17 h, Lens-PSG dimanche 20 h 45 : place à la 15e journée.",
+      "react": "L'OM peut encore y croire ? 🤔🔥",
+      "source": "BeFoot · Ligue1.com"
+    },
+    {
+      "tag": "OM",
+      "title": "Garcia et Cornelius absents",
+      "detail": "Forfaits pour Brest selon Genesio, les deux défenseurs sont en reprise.",
+      "react": "Genesio va devoir bricoler 🔧😅",
+      "source": "Foot Marseille · Stéphane Larue"
+    },
+    {
+      "tag": "Real Madrid",
+      "title": "Courtois et Endrick à l'arrêt",
+      "detail": "Entorse de la cheville pour l'un, pied fracturé et opération pour l'autre.",
+      "react": "Qui dans les cages vs Getafe ? 🧤🤔",
+      "source": "Football España · Minuto30"
+    },
+    {
+      "tag": "Mercato",
+      "title": "5 % du transfert pour le joueur",
+      "detail": "Règle FIFA en vigueur ce 1er janvier, pour les salaires sous 150 000 €/an.",
+      "react": "Les petits salaires disent merci 💸😏",
+      "source": "FIFA · Sport News Africa"
+    },
+    {
+      "tag": "PSG",
+      "title": "Paris attaque 2027 sans Kvara",
+      "detail": "Kvaratskhelia et Doué, blessés au genou, manqueront le déplacement à Lens.",
+      "react": "Dembélé, à toi de jouer ! 💪⚽",
+      "source": "BeFoot · Foot Mercato"
+    }
+  ]
+}
