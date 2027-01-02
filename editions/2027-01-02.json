@@ -1,0 +1,40 @@
+{
+  "date": "Samedi 2 janvier 2027",
+  "items": [
+    {
+      "tag": "OM",
+      "title": "La tempête Éric cloue l'OM",
+      "detail": "Vol annulé vendredi : Marseille part ce samedi matin pour Brest-OM (17 h).",
+      "react": "Brest a le vent dans le dos ? 🌬️😅",
+      "source": "Foot Mercato · Le Phocéen"
+    },
+    {
+      "tag": "Ligue 1",
+      "title": "Maouassa rebondit à Angers",
+      "detail": "Sans club depuis l'été, le latéral gauche signe jusqu'en juin 2028.",
+      "react": "L'essai est transformé ! ✍️✅",
+      "source": "Ouest-France · Walfoot"
+    },
+    {
+      "tag": "Liga",
+      "title": "Derby sans De Jong pour le Barça",
+      "detail": "Christensen aussi absent ce soir (21 h) face à un Espanyol invaincu en 7.",
+      "react": "Joan Garcia, accueil glacial ? 🥶🧤",
+      "source": "EFE (Infobae) · La Grada"
+    },
+    {
+      "tag": "Premier League",
+      "title": "Leeds s'invite dans le top 4",
+      "detail": "3-1 contre Everton, avec un but de l'ancien Toffee Calvert-Lewin.",
+      "react": "La revanche se mange froide 😏🔥",
+      "source": "Maxifoot · Citi Sports"
+    },
+    {
+      "tag": "Afrique du Sud",
+      "title": "Sundowns pleure Arthur Sales",
+      "detail": "Le Brésilien, 24 ans, s'était blessé à la tête à l'entraînement le 19/12.",
+      "react": "Repose en paix, Arthur 🕊️🙏",
+      "source": "ESPN · TimesLive"
+    }
+  ]
+}
